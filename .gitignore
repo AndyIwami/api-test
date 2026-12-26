@@ -1,0 +1,5 @@
+.DS_Store
+*.log
+*.ini
+__pycache__
+*.pyc
